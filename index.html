@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>999抗病毒口服液 广州推广方案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'sanjiu-green': '#00873E',
+                        'sanjiu-light': '#E8F5E9',
+                        'sanjiu-accent': '#FFC107',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="bg-gray-100 text-gray-800 h-screen flex flex-col font-sans" id="app-body">
+
+    <header class="bg-white shadow-sm p-4 flex justify-between items-center z-10 shrink-0">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 bg-sanjiu-green rounded flex items-center justify-center text-white font-bold text-xs">999</div>
+            <h1 class="font-bold text-lg text-gray-800">营销管培生复试汇报 (实证版)</h1>
+        </div>
+        <div class="flex items-center gap-3">
+            <button id="btn-fullscreen" type="button" class="flex items-center gap-2 text-sanjiu-green hover:bg-green-50 px-3 py-1.5 rounded-lg transition-colors" title="全屏演示">
+                <i class="fas fa-expand" id="fullscreen-icon"></i>
+                <span id="fullscreen-label">全屏</span>
+            </button>
+            <div class="text-sm font-medium text-gray-500 bg-gray-100 px-3 py-1 rounded-full">
+                幻灯片 <span id="current-page">1</span> / <span id="total-pages">7</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow p-4 md:p-8 flex items-center justify-center relative max-w-6xl mx-auto w-full" id="main-stage">
+        <div class="ppt-scale-wrapper" id="ppt-scale-wrapper">
+        <div class="ppt-container" id="ppt-container">
+            <div class="ppt-content flex flex-col">
+
+                <div class="slide active flex-col h-full bg-gradient-to-br from-white to-sanjiu-light" id="slide-1">
+                    <div class="flex items-center justify-between pt-10 pb-4 px-10 md:px-14">
+                        <div class="w-14 h-14 md:w-16 md:h-16 bg-sanjiu-green rounded-lg flex items-center justify-center text-white font-bold text-xl md:text-2xl shadow-md flex-shrink-0">999</div>
+                        <div class="px-4 py-2 bg-green-100 text-sanjiu-green rounded-full font-bold text-sm md:text-base border border-green-200">数据洞察 ➔ 痛点验证 ➔ 策略破局</div>
+                    </div>
+                    <div class="flex-grow flex flex-col justify-center px-10 md:px-16 pb-4 -mt-8">
+                        <div class="max-w-3xl">
+                            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-4 tracking-tight" style="line-height: 1.2;">
+                                <span class="block mb-0.5">逆势突围：</span>
+                                <span class="text-sanjiu-green block">从"品牌引流"到"品类驱动"</span>
+                            </h1>
+                            <h2 class="text-xl md:text-2xl text-gray-500 leading-relaxed font-normal mt-1">基于广州市场渠道痛点洞察的 999 抗病毒口服液推广策略</h2>
+                        </div>
+                    </div>
+                    <div class="border-t border-gray-200/80 px-10 md:px-14 py-6">
+                        <p class="text-gray-500 font-medium text-base md:text-lg">温广源 新加坡国立大学</p>
+                        <p class="text-gray-400 text-sm md:text-base mt-1">基于 O2O+B2C 真实样本交叉验证</p>
+                    </div>
+                </div>
+
+                <div class="slide flex-col h-full bg-white p-10" id="slide-2">
+                    <div class="flex justify-between items-end mb-8 border-b-4 border-sanjiu-green pb-2">
+                        <h2 class="text-3xl font-bold text-sanjiu-green">敏捷调研大盘：数据样本与观测维度</h2>
+                        <span class="text-gray-500 font-medium"><i class="fas fa-database text-sanjiu-green"></i> 纯线上定量+定性验证</span>
+                    </div>
+                    <div class="flex gap-6 h-full pb-6">
+                        <div class="w-1/2 flex flex-col gap-4">
+                            <div class="bg-gray-50 rounded-xl p-5 border border-gray-200 shadow-sm flex-grow">
+                                <h3 class="font-bold text-gray-800 mb-4"><i class="fas fa-map-marker-alt text-red-500 mr-2"></i> 主战场：广州(竞品大本营) O2O抽样</h3>
+                                <div class="flex justify-around items-center h-24 mb-2">
+                                    <div class="text-center">
+                                        <div class="text-3xl font-bold text-blue-600">CBD区</div>
+                                        <div class="text-sm text-gray-500 mt-1">高德置地 (大型连锁)</div>
+                                    </div>
+                                    <div class="h-12 w-px bg-gray-300"></div>
+                                    <div class="text-center">
+                                        <div class="text-3xl font-bold text-green-600">住宅区</div>
+                                        <div class="text-sm text-gray-500 mt-1">江南西 (社区连锁)</div>
+                                    </div>
+                                    <div class="h-12 w-px bg-gray-300"></div>
+                                    <div class="text-center">
+                                        <div class="text-3xl font-bold text-orange-500">城中村</div>
+                                        <div class="text-sm text-gray-500 mt-1">石牌村 (单体/诊所)</div>
+                                    </div>
+                                </div>
+                                <div class="bg-blue-50 text-blue-800 text-sm p-3 rounded text-center font-medium">
+                                    共捕获 <span class="font-bold text-lg text-blue-600">9</span> 家典型药店的终端自然排名与定价策略
+                                </div>
+                                <div class="mt-3 rounded-lg overflow-hidden border border-gray-200 bg-gray-50 flex-grow min-h-[140px] flex items-center justify-center">
+                                    <img src="assets/images/guangzhou-sampling-map.png" alt="广州空间多维采样：珠江新城高德置地、江南西、石牌村" class="w-full h-full object-contain">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-1/2 flex flex-col gap-4">
+                            <div class="bg-gray-50 rounded-xl p-5 border border-gray-200 shadow-sm">
+                                <h3 class="font-bold text-gray-800 mb-4"><i class="fas fa-search-dollar text-orange-500 mr-2"></i> B2C 全网大盘交叉比对</h3>
+                                <div class="space-y-4">
+                                    <div>
+                                        <div class="flex justify-between text-sm mb-1"><span class="text-gray-600">天猫标价监控数据量</span><span class="font-bold">头部旗舰店</span></div>
+                                        <div class="w-full bg-gray-200 rounded-full h-2"><div class="bg-orange-400 h-2 rounded-full" style="width: 100%"></div></div>
+                                    </div>
+                                    <div>
+                                        <div class="flex justify-between text-sm mb-1"><span class="text-gray-600">淘宝评价情感分析样本</span><span class="font-bold">超 10,000+ 条</span></div>
+                                        <div class="w-full bg-gray-200 rounded-full h-2"><div class="bg-purple-500 h-2 rounded-full" style="width: 100%"></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-red-50 border-l-4 border-red-500 p-4 rounded-r-xl flex-grow flex flex-col justify-center">
+                                <h4 class="font-bold text-red-700 mb-2">调研核心发现：渠道推力与消费者心理的偏差</h4>
+                                <ul class="list-disc pl-5 text-sm text-red-800 space-y-1">
+                                    <li><strong>B端：</strong>渠道推力受阻。 竞品利用高毛利空间占据首屏，999面临严重的"终端拦截"挑战。</li>
+                                    <li><strong>C端：</strong>价值感知偏差。 线上低价策略引发了常备药用户对"效期确定性"的心理缺口。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide flex-col h-full bg-white p-10" id="slide-3">
+                    <div class="flex justify-between items-end mb-4 border-b-4 border-sanjiu-green pb-1.5">
+                        <h2 class="text-3xl font-bold text-sanjiu-green">实证一：终端排名被封杀，竞品全面拦截</h2>
+                        <span class="bg-red-100 text-red-600 px-3 py-1 rounded text-sm font-bold">B端痛点验证</span>
+                    </div>
+                    <div class="flex gap-6 h-full pb-4">
+                        <div class="w-4/12 relative flex-shrink-0 flex items-center justify-center">
+                            <div class="absolute top-0 right-0 bg-red-500 text-white px-3 py-1 text-sm font-bold rounded-bl-lg z-10">广州江南西 (住宅区) 实测</div>
+                            <img src="assets/images/jiangnanxi-o2o-search.png" alt="抗病毒口服液 O2O 搜索首屏（江南西）" class="max-w-full w-[70%] max-h-[48vh] object-contain" onerror="this.src='https://via.placeholder.com/300x500?text=江南西O2O搜索截图'">
+                        </div>
+                        <div class="w-8/12 flex flex-col justify-center min-w-0">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-3 flex items-center gap-2">
+                                <i class="fas fa-chart-pie text-blue-500"></i> O2O 首屏自然推荐占比 (基于抽样)
+                            </h3>
+                            <div class="bg-gray-50 p-4 rounded-xl border border-gray-200 mb-4">
+                                <div class="mb-2">
+                                    <div class="flex justify-between text-base font-bold mb-0.5">
+                                        <span class="text-orange-600">香雪抗病毒口服液 (占据首位/推荐位)</span>
+                                        <span class="text-orange-600">约 80% 门店</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-4 overflow-hidden">
+                                        <div class="bg-orange-500 h-4 rounded-full bar-fill" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="mb-2">
+                                    <div class="flex justify-between text-base font-bold mb-0.5">
+                                        <span class="text-sanjiu-green">999抗病毒口服液 (被折叠/排名靠后)</span>
+                                        <span class="text-sanjiu-green">仅 20% 门店</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-4 overflow-hidden">
+                                        <div class="bg-sanjiu-green h-4 rounded-full bar-fill" style="width: 20%; animation-delay: 0.2s;"></div>
+                                    </div>
+                                </div>
+                                <div class="border-t border-dashed border-gray-300 pt-3 mt-2">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <div class="flex items-center gap-2 text-base font-bold text-gray-800">
+                                            <i class="fas fa-calculator text-blue-500"></i>
+                                            <span>单支比价模型</span>
+                                        </div>
+                                        <div class="text-sm text-gray-500">单位：元/支</div>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-2 text-sm text-gray-700 mb-1">
+                                        <div class="font-semibold text-gray-500">产品</div>
+                                        <div class="font-semibold text-gray-500 text-right">包装 & 价格</div>
+                                        <div class="font-semibold text-sanjiu-green text-right">单支单价</div>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-2 items-center mb-0.5">
+                                        <div class="font-semibold text-sanjiu-green">999 抗病毒</div>
+                                        <div class="text-right">16.7 元 / 12 支</div>
+                                        <div class="text-right font-bold text-sanjiu-green">≈ 1.39 元/支</div>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-2 items-center mb-1">
+                                        <div class="font-semibold text-orange-500">竞品大包装</div>
+                                        <div class="text-right">32.8 元 / 18 支</div>
+                                        <div class="text-right font-bold text-orange-600">≈ 1.82 元/支</div>
+                                    </div>
+                                    <div class="text-sm text-red-600 font-semibold mt-0.5 text-right">
+                                        单支贵约 <span class="text-lg align-middle">31%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-red-50 border-l-4 border-red-500 p-3 rounded-r-xl">
+                                <h4 class="font-bold text-red-800 text-base mb-1"><i class="fas fa-bullseye"></i> 商业推论</h4>
+                                <p class="text-gray-700 text-sm leading-snug">正如左图所示，在江南西这类核心商圈，搜索前三名<strong>全被香雪霸占</strong>。门店主动放弃主推 999。这不是品牌力不行，而是<strong>渠道推力出现了根本性断裂</strong>。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide flex-col h-full bg-white p-10" id="slide-4">
+                    <div class="flex justify-between items-end mb-6 border-b-4 border-sanjiu-green pb-2">
+                        <h2 class="text-3xl font-bold text-sanjiu-green">实证二：全域价盘倒挂，导致终端“推力”断层</h2>
+                        <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded text-sm font-bold">根源数据剖析</span>
+                    </div>
+                    <div class="flex gap-8 h-full pb-6">
+                        <div class="w-5/12 flex flex-col gap-4">
+                            <div class="relative bg-gray-100 rounded-xl border border-gray-200 p-1 shadow-sm h-1/2">
+                                <div class="absolute top-0 left-0 bg-orange-500 text-white px-2 py-1 text-xs font-bold rounded-br-lg z-10">天猫百亿补贴</div>
+                                <img src="assets/images/tmall-baiyi-butie.png" alt="天猫百亿补贴 999抗病毒口服液 ¥9.81" class="img-evidence w-full h-full object-contain" onerror="this.src='https://via.placeholder.com/300x150?text=天猫百亿补贴截图'">
+                            </div>
+                            <div class="relative bg-gray-100 rounded-xl border border-gray-200 p-1 shadow-sm h-1/2">
+                                <div class="absolute top-0 left-0 bg-blue-500 text-white px-2 py-1 text-xs font-bold rounded-br-lg z-10">淘宝中差评挖掘</div>
+                                <img src="assets/images/taobao-chaping.png" alt="淘宝中差评：日期不太新鲜" class="img-evidence w-full h-full object-contain" onerror="this.src='https://via.placeholder.com/300x150?text=淘宝差评截图'">
+                            </div>
+                        </div>
+                        <div class="w-7/12 flex flex-col justify-center">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2">
+                                <i class="fas fa-chart-bar text-red-500"></i> 12支装 跨渠道价格博弈对比
+                            </h3>
+                            <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 mb-8 relative">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-32 text-sm font-bold text-gray-600 text-right pr-4">天猫促销底价</div>
+                                    <div class="flex-grow bg-red-100 rounded-r h-8 flex items-center relative bar-fill" style="width: 42%">
+                                        <span class="absolute right-2 font-bold text-red-600">¥ 9.81</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center mb-4">
+                                    <div class="w-32 text-sm font-bold text-gray-500 text-right pr-4">推测线下进货价</div>
+                                    <div class="flex-grow bg-gray-300 rounded-r h-8 flex items-center relative bar-fill" style="width: 55%; animation-delay: 0.1s;">
+                                        <span class="absolute right-2 font-bold text-gray-700">约 ¥ 12.00</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-32 text-sm font-bold text-sanjiu-green text-right pr-4">广州线下O2O价</div>
+                                    <div class="flex-grow bg-green-100 rounded-r h-8 flex items-center relative bar-fill" style="width: 72%; animation-delay: 0.2s;">
+                                        <span class="absolute right-2 font-bold text-sanjiu-green">¥ 14.5 ~ 20.0</span>
+                                    </div>
+                                </div>
+                                <p class="text-[10px] text-gray-400 mt-3 text-center">*进货成本为基于公开商业数据推演的假设边界，仅用于说明终端利润挤压逻辑。</p>
+                            </div>
+                            <div class="bg-orange-50 border-l-4 border-orange-500 p-5 rounded-r-xl">
+                                <h4 class="font-bold text-orange-800 text-lg mb-2"><i class="fas fa-lightbulb"></i> 核心洞察：从"倒挂"到"效期焦虑"</h4>
+                                <p class="text-gray-700">天猫 <strong class="text-red-600">9.81元</strong> 的价格甚至低于线下门店拿货价，老板卖一盒亏一盒，必然拒卖。<br>但如图2所示，异常低价往往会触发消费者对「清仓」的隐忧。这 0.05% 的差评，精准暴露出在家庭囤药场景下，消费者最底层的「效期焦虑」！这也是线下实体店反制低价、提供情绪溢价的唯一抓手。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide flex-col h-full bg-sanjiu-light p-10" id="slide-5">
+                    <h2 class="text-3xl font-bold text-sanjiu-green border-b-4 border-sanjiu-green pb-2 inline-block mb-8">B端对策：重塑利益机制，打破门店"拒推"僵局</h2>
+                    <div class="grid grid-cols-2 gap-8 h-full pb-8">
+                        <div class="bg-white rounded-xl p-8 shadow-md border-t-4 border-blue-500 flex flex-col relative overflow-hidden">
+                            <i class="fas fa-box-open absolute -bottom-4 -right-4 text-8xl text-blue-50 opacity-50"></i>
+                            <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-xl mb-4 z-10"><i class="fas fa-shield-alt"></i></div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4 z-10">策略一：全渠道规格隔离 (防比价)</h3>
+                            <p class="text-gray-600 mb-6 flex-grow z-10">既然 12 支装价格已透明崩盘，我们必须为线下创造<strong>定价安全区</strong>。</p>
+                            <div class="bg-blue-50 p-4 rounded-lg border border-blue-100 z-10">
+                                <h4 class="font-bold text-blue-800 mb-2">执行方案：</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>电商主力供货：12支/盒</li>
+                                    <li><strong>线下实体特供：10支/6支急用装</strong></li>
+                                    <li>结果：切断直接比价，保护线下毛利。</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl p-8 shadow-md border-t-4 border-green-500 flex flex-col relative overflow-hidden">
+                            <i class="fas fa-link absolute -bottom-4 -right-4 text-8xl text-green-50 opacity-50"></i>
+                            <div class="w-12 h-12 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-xl mb-4 z-10"><i class="fas fa-handshake"></i></div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4 z-10">策略二：推行"流量+利润"联合包</h3>
+                            <p class="text-gray-600 mb-6 flex-grow z-10">转变拜访话术，明确定义 999 为门店的<strong>"客流发动机"</strong>。</p>
+                            <div class="bg-green-50 p-4 rounded-lg border border-green-100 z-10">
+                                <h4 class="font-bold text-green-800 mb-2">执行方案：</h4>
+                                <ul class="list-disc pl-5 text-sm text-gray-700 space-y-1">
+                                    <li>进货要求：999 必须与高毛利维C/布洛芬绑定陈列。</li>
+                                    <li>算账逻辑：不拼单盒毛利，帮老板算<strong>总客单价连带利润</strong>的账。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide flex-col h-full bg-sanjiu-light p-10" id="slide-6">
+                    <h2 class="text-3xl font-bold text-sanjiu-green border-b-4 border-sanjiu-green pb-2 inline-block mb-8">C端对策："新鲜守护，码上防御" 动销双响炮</h2>
+                    <div class="grid grid-cols-2 gap-8 h-full pb-8">
+                        <div class="bg-white rounded-xl p-8 shadow-md border-t-4 border-purple-500 flex flex-col">
+                            <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center text-xl mb-4"><i class="fas fa-crosshairs"></i></div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">战术一：O2O 定点引流 (反拦截)</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">在流感季，联合美团外卖针对历史易感人群派发<strong>"999专属抵扣核销券"</strong>。</p>
+                            <div class="bg-purple-50 p-4 rounded-lg border border-purple-100 text-sm text-purple-900">
+                                <i class="fas fa-bolt text-yellow-500 mr-2"></i><strong>实战意义：</strong>消费者凭明确品牌的核销券进店，直接废除竞品导购的话术拦截空间，化被动防御为主动引流。
+                            </div>
+                        </div>
+                        <div class="bg-white rounded-xl p-8 shadow-md border-t-4 border-red-500 flex flex-col">
+                            <div class="w-12 h-12 bg-red-100 text-red-600 rounded-full flex items-center justify-center text-xl mb-4"><i class="fas fa-calendar-check"></i></div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">战术二："新鲜看得见" 线下专场</h3>
+                            <p class="text-gray-600 mb-4 flex-grow">针对电商评价的 0.05% "临期差评"，将网购的<strong>"效期盲盒"</strong>转化为实体的绝对优势。</p>
+                            <div class="bg-red-50 p-4 rounded-lg border border-red-100 text-sm text-red-900">
+                                <i class="fas fa-heart text-red-500 mr-2"></i><strong>实战意义：</strong>为门店提供"100%最新批次"陈列物料。告诉家庭用户：线下贵两块钱，买的是"新鲜无忧"的确定性情绪价值。
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide flex-col h-full bg-white p-12 relative" id="slide-7">
+                    <h2 class="text-3xl font-bold text-sanjiu-green border-b-4 border-sanjiu-green pb-2 inline-block mb-10">入职百天计划：从线上推演 到 实地验证</h2>
+                    <div class="flex items-center justify-center gap-4 w-full max-w-4xl mx-auto mb-12">
+                        <div class="bg-blue-50 border border-blue-200 p-4 rounded-lg text-center w-1/3 shadow-sm">
+                            <i class="fas fa-chart-line text-3xl text-blue-500 mb-2"></i>
+                            <h4 class="font-bold text-gray-800">第一步：商业推演 (今日)</h4>
+                            <p class="text-xs text-gray-500 mt-1">基于 O2O+B2C 数据锁定痛点</p>
+                        </div>
+                        <i class="fas fa-arrow-right text-gray-300 text-2xl"></i>
+                        <div class="bg-purple-50 border border-purple-200 p-4 rounded-lg text-center w-1/3 shadow-sm">
+                            <i class="fas fa-lightbulb text-3xl text-purple-500 mb-2"></i>
+                            <h4 class="font-bold text-gray-800">第二步：策略假设</h4>
+                            <p class="text-xs text-gray-500 mt-1">提炼"规格隔离"与"效期营销"方案</p>
+                        </div>
+                        <i class="fas fa-arrow-right text-gray-300 text-2xl"></i>
+                        <div class="bg-green-50 border-2 border-green-400 p-4 rounded-lg text-center w-1/3 transform scale-105 shadow-md">
+                            <i class="fas fa-walking text-3xl text-sanjiu-green mb-2"></i>
+                            <h4 class="font-bold text-sanjiu-green">第三步：实地验证 (入职后)</h4>
+                            <p class="text-xs text-gray-600 mt-1">深扎广州城中村/CBD 核实校准</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 text-center mx-16">
+                        <p class="text-xl text-gray-700 italic font-serif">"数据发现问题，双脚丈量真相。我期待带着这份商业推演，真正走进广州的药店终端。"</p>
+                        <h3 class="text-3xl font-bold text-sanjiu-green mt-8">感谢各位面试官的聆听！</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 shrink-0">
+        <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+            <button id="toggle-notes" class="flex items-center gap-2 text-sanjiu-green font-semibold hover:bg-green-50 px-4 py-2 rounded transition-colors">
+                <i class="fas fa-comment-alt"></i> 显示演讲逐字稿
+            </button>
+            <div class="flex items-center gap-4">
+                <button id="btn-prev" class="bg-gray-200 hover:bg-gray-300 text-gray-700 px-6 py-2 rounded-lg font-medium transition-colors flex items-center gap-2 disabled:opacity-50">
+                    <i class="fas fa-chevron-left"></i> 上一页
+                </button>
+                <button id="btn-next" class="bg-sanjiu-green hover:bg-green-700 text-white px-6 py-2 rounded-lg font-medium transition-colors flex items-center gap-2 disabled:opacity-50">
+                    下一页 <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        <div id="notes-container" class="notes-panel bg-gray-50 border-t border-gray-200">
+            <div class="max-w-6xl mx-auto p-6 text-gray-700 leading-relaxed text-lg font-serif" id="script-content"></div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+/* 幻灯片显示控制 */
+.slide {
+    display: none;
+}
+.slide.active {
+    display: flex;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 缩放包装器：普通模式下占满 main，避免 flex 子项被压扁 */
+.ppt-scale-wrapper {
+    width: 100%;
+    max-width: 100%;
+}
+/* 16:9 演示容器 */
+.ppt-container {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+.ppt-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+/* 演讲逐字稿面板 */
+.notes-panel {
+    transition: max-height 0.3s ease-in-out;
+    max-height: 0;
+    overflow: hidden;
+}
+.notes-panel.open {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* 图片样式与占位 */
+.img-evidence {
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+.img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* 柱状图填充动画 */
+.bar-fill {
+    animation: fillBar 1s ease-out forwards;
+    transform-origin: left;
+}
+@keyframes fillBar {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+    }
+}
+
+/* 全屏模式：隐藏顶栏与底栏 */
+body.fullscreen-active header,
+body.fullscreen-active footer {
+    display: none !important;
+}
+body.fullscreen-active main {
+    padding: 0;
+    max-width: none;
+    width: 100vw;
+    height: 100vh;
+}
+/* 全屏时缩放包装器填满并居中，用于等比例缩放幻灯片 */
+body.fullscreen-active .ppt-scale-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+/* 全屏时幻灯片框固定逻辑尺寸，由 JS 设置 width/height/transform 做等比例缩放 */
+body.fullscreen-active .ppt-container.ppt-container--scaled {
+    flex-shrink: 0;
+    padding-top: 0 !important;
+    box-shadow: none;
+    border-radius: 0;
+    transform-origin: center center;
+}

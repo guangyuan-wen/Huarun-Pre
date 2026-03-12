@@ -1,0 +1,306 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>999抗病毒口服液 - 线上调研表格 (双城版)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        td[contenteditable="true"]:focus { outline: 2px solid #3b82f6; background-color: #eff6ff; border-radius: 2px; }
+        td[contenteditable="true"]:empty:before { content: "点击输入..."; color: #9ca3af; pointer-events: none; display: block; }
+        .tab-active { background-color: #2563eb; color: white; border-color: #2563eb; }
+        .tab-inactive { background-color: #f3f4f6; color: #4b5563; border-color: #d1d5db; hover:bg-gray-200; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 p-4 md:p-8 font-sans">
+    <div class="max-w-screen-2xl mx-auto">
+        <!-- 头部信息区 -->
+        <div class="bg-white rounded-t-xl shadow-sm border-b border-gray-200 p-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+                <h1 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    999抗病毒口服液 - O2O 市场调研表 (广深双城对比)
+                </h1>
+                <p class="text-sm text-gray-500 mt-1">
+                    <span class="font-semibold text-gray-700">核心课题：</span>如何在竞品大本营（广州）实现突围与反拦截
+                </p>
+            </div>
+            <button onclick="exportCurrentTableToCSV()" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg shadow-sm transition-colors flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                导出当前 Sheet (CSV)
+            </button>
+        </div>
+
+        <!-- 选项卡 (Tabs) -->
+        <div class="bg-white px-6 pt-4 flex gap-2 border-b border-gray-200">
+            <button onclick="switchTab('gz')" id="tab-gz" class="tab-active px-6 py-2.5 rounded-t-lg font-bold text-sm border-t border-l border-r transition-colors flex items-center gap-2">
+                🔥 Sheet 2: 广州市 (核心攻坚战)
+            </button>
+            <button onclick="switchTab('sz')" id="tab-sz" class="tab-inactive px-6 py-2.5 rounded-t-lg font-medium text-sm border-t border-l border-r transition-colors flex items-center gap-2">
+                🛡️ Sheet 1: 深圳市 (基准对照组)
+            </button>
+        </div>
+
+        <!-- 表格容器: 广州 (默认显示) -->
+        <div id="table-gz" class="bg-white shadow-sm overflow-x-auto rounded-b-xl">
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-red-50 sticky top-0">
+                    <tr>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider border-r border-red-200 w-12 text-center">序号</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider border-r border-red-200 w-32">广州观测点</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider border-r border-red-200 w-48">药店名称</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider border-r border-red-200 w-40">排名前列的品牌(测拦截)</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider border-r border-red-200 w-32">999标价及表现</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider border-r border-red-200 w-32">香雪标价及表现</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-red-800 uppercase tracking-wider">战略洞察 / 异常备注</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                    <!-- 广州 A: CBD -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">1</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-blue-50/30">A. 高德置地<br><span class="text-xs text-gray-500">(顶级CBD区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">急达兔大药房</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">第1是香雪</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">未在前排展示</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">32.8元 (18支)</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">痛点：核心区强推香雪，主打大规格(18支)拉高客单价。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">2</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-blue-50/30">A. 高德置地<br><span class="text-xs text-gray-500">(顶级CBD区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">健民医药</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">第1香雪，第2是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">14.5元(补贴)<br>月售91</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">26元 (18支)<br>月售100+</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">洞察：药房将高利润的香雪放首位，但999靠着低价(14.5)和消费者强点名率，销量依然坚挺。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors border-b-2 border-gray-300">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">3</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-blue-50/30">A. 高德置地<br><span class="text-xs text-gray-500">(顶级CBD区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">盛朝医药</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">自然排名第3是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">16.2元 (12支)<br>月售50</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">视野内未现</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">正常单体店表现，依靠品牌自然动销。</td>
+                    </tr>
+
+                    <!-- 广州 B: 住宅区 -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">4</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-green-50/30">B. 江南西<br><span class="text-xs text-gray-500">(高密住宅区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">急达兔大药房</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">第1是香雪</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">被挤到第4排位<br>16.7元 (补贴)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">32.8元 (18支)<br>满3件促销</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">重磅痛点(全面封杀)：在家庭备药重镇，该平台前3名结果竟全被香雪霸占。999不仅排位极低，还必须靠“官方补贴”维持基础销量。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">5</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-green-50/30">B. 江南西<br><span class="text-xs text-gray-500">(高密住宅区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">百源堂</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">第2是香雪</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">被折叠/未首推</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">29.8元 (18支)</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">同上，本地老字号连锁也被香雪的高毛利政策攻陷。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors border-b-2 border-gray-300">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">6</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-green-50/30">B. 江南西<br><span class="text-xs text-gray-500">(高密住宅区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">益丰大药房</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">第3是香雪</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">被折叠/未首推</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">24.99元 (18支)<br>免配送费</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">大连锁(益丰)甚至倒贴配送费主推香雪，说明单盒利润足够覆盖运费。999在此生态中极度被动。</td>
+                    </tr>
+
+                    <!-- 广州 C: 城中村 -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">7</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-orange-50/30">C. 石牌村<br><span class="text-xs text-gray-500">(打工人/下沉区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">健民医药</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">第2香雪，第3是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">14.5元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">26元 (18支)</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">下沉市场依然是香雪拦截在前。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">8</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-orange-50/30">C. 石牌村<br><span class="text-xs text-gray-500">(打工人/下沉区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">大参林(石牌西店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">排第4是香雪</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">未在前排展示</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">22.8元 (10支)<br>免配送费</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">异常发现：香雪在此处使用了【10支装】规格扰乱比价。999需要警惕竞品的灵活规格战术。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">9</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-orange-50/30">C. 石牌村<br><span class="text-xs text-gray-500">(打工人/下沉区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">急达兔大药房</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">第1是香雪</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">未在前排展示</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200 cursor-text" contenteditable="true">32.8元 (18支)</td>
+                        <td class="px-4 py-3 text-gray-700 cursor-text" contenteditable="true">城中村的O2O药房标价反而比平时贵，吃定了下沉市场急用药、不比价的心理。</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 表格容器: 深圳 (完整对照组) -->
+        <div id="table-sz" class="hidden bg-white shadow-sm overflow-x-auto rounded-b-xl">
+             <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-blue-50 sticky top-0">
+                    <tr>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider border-r border-blue-200 w-12 text-center">序号</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider border-r border-blue-200 w-48">深圳观测点 (商圈)</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider border-r border-blue-200 w-48">药店名称</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider border-r border-blue-200 w-32">药店类型</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider border-r border-blue-200 w-48">自然排名前3的品牌</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider border-r border-blue-200 w-32">999是否有货？</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider border-r border-blue-200 w-40">999标价及规格</th>
+                        <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-blue-800 uppercase tracking-wider">核心痛点/异常备注 (基准情况)</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                    <!-- 深圳 A: CBD -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">1</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-blue-50/30">A. 南山区 万象天地<br><span class="text-xs text-gray-500">(CBD白领区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">民心大药房(大冲店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">连锁药房</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">999(带有"广告"标签)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">20.9元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">靠投流维持首位，非自然动销。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">2</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-blue-50/30">A. 南山区 万象天地<br><span class="text-xs text-gray-500">(CBD白领区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">国大药房(科兴店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">大型全国连锁</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">自然排名第一是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-blue-200">15.3元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">大连锁价格极低(15.3元)，破坏中小药店价格体系。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors border-b-2 border-gray-300">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">3</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-blue-50/30">A. 南山区 万象天地<br><span class="text-xs text-gray-500">(CBD白领区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">宝立康医药(松坪山)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">中小连锁</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">自然排名第四是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">19.5元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">无补贴的中小药房沦为比价炮灰。</td>
+                    </tr>
+
+                    <!-- 深圳 B: 住宅区 -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">4</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-green-50/30">B. 龙华区 壹成中心<br><span class="text-xs text-gray-500">(高密住宅区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">南北药行(春江天玺店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">社区连锁药房</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">自然排名第一是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">18.2元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">常态化平价销售。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">5</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-green-50/30">B. 龙华区 壹成中心<br><span class="text-xs text-gray-500">(高密住宅区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">龙新国药房(龙华店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">平价药房</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">自然排名第二是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">15.57元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">住宅区价格内卷，倒贴配送费拉客，毛利极低。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors border-b-2 border-gray-300">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">6</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-green-50/30">B. 龙华区 壹成中心<br><span class="text-xs text-gray-500">(高密住宅区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">捷泰大药房(油松店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">社区单体店</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">第三是999，第四是香雪</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">15.6元 (10支)</td>
+                        <td class="px-4 py-3 text-gray-700">出现10支装规格；紧贴竞品陈列，拦截风险高。</td>
+                    </tr>
+
+                    <!-- 深圳 C: 城中村 -->
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">7</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-orange-50/30">C. 龙岗区 南岭村<br><span class="text-xs text-gray-500">(高密城中村/价格敏感区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">捷泰大药房(沙平店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">城中村平价店</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">自然排名第一是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">15.3元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">出现“商家自配”，下沉门店极致压缩成本。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">8</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-orange-50/30">C. 龙岗区 南岭村<br><span class="text-xs text-gray-500">(高密城中村/价格敏感区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">一德堂药房(南岭店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">城中村单体店</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">自然排名第二是999</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">17.9元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">价格体系混乱。</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 transition-colors">
+                        <td class="px-4 py-3 whitespace-nowrap text-center text-gray-500 font-medium border-r border-gray-200">9</td>
+                        <td class="px-4 py-3 text-gray-800 border-r border-gray-200 bg-orange-50/30">C. 龙岗区 南岭村<br><span class="text-xs text-gray-500">(高密城中村/价格敏感区)</span></td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">明华堂大药房(南岭店)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">城中村单体店</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">999(广告)+香雪(紧随)</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">有</td>
+                        <td class="px-4 py-3 text-gray-700 border-r border-gray-200">17.7元 (12支)</td>
+                        <td class="px-4 py-3 text-gray-700">重磅痛点：买999广告引流，紧接着放低价高毛利的香雪做拦截，999沦为炮灰。</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(city) {
+            // Reset styles
+            document.getElementById('tab-gz').className = 'tab-inactive px-6 py-2.5 rounded-t-lg font-medium text-sm border-t border-l border-r transition-colors flex items-center gap-2';
+            document.getElementById('tab-sz').className = 'tab-inactive px-6 py-2.5 rounded-t-lg font-medium text-sm border-t border-l border-r transition-colors flex items-center gap-2';
+            document.getElementById('table-gz').classList.add('hidden');
+            document.getElementById('table-sz').classList.add('hidden');
+
+            // Set active
+            document.getElementById('tab-' + city).className = 'tab-active px-6 py-2.5 rounded-t-lg font-bold text-sm border-t border-l border-r transition-colors flex items-center gap-2';
+            document.getElementById('table-' + city).classList.remove('hidden');
+        }
+
+        function exportCurrentTableToCSV() {
+            let activeTableId = document.getElementById('table-gz').classList.contains('hidden') ? 'table-sz' : 'table-gz';
+            let filename = activeTableId === 'table-gz' ? '市场调研数据_广州攻坚战.csv' : '市场调研数据_深圳基准组.csv';
+            
+            let csv = [];
+            let rows = document.querySelectorAll(`#${activeTableId} table tr`);
+            for (let i = 0; i < rows.length; i++) {
+                let row = [], cols = rows[i].querySelectorAll("td, th");
+                for (let j = 0; j < cols.length; j++) {
+                    let data = cols[j].innerText.replace(/(\r\n|\n|\r)/gm, " ").trim();
+                    data = data.replace(/"/g, '""');
+                    row.push('"' + data + '"');
+                }
+                csv.push(row.join(","));
+            }
+            let csvFile = new Blob(["\uFEFF" + csv.join("\n")], {type: "text/csv;charset=utf-8;"});
+            let downloadLink = document.createElement("a");
+            downloadLink.download = filename;
+            downloadLink.href = window.URL.createObjectURL(csvFile);
+            downloadLink.style.display = "none";
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+        }
+    </script>
+</body>
+</html>
