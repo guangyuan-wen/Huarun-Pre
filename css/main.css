@@ -52,6 +52,11 @@
     overflow-y: auto;
 }
 
+/* 调研数据表图片：以原始尺寸显示、容器可滚动，避免低分辨率图被放大变模糊 */
+.survey-table-img {
+    image-rendering: auto;
+}
+
 /* 图片样式与占位 */
 .img-evidence {
     object-fit: contain;
